@@ -1,7 +1,7 @@
 {
   "name": "@js-lion/github-s3-action",
   "description": "github actions s3 upload",
-  "version": "1.1.0",
+  "version": "2.0.0",
   "type": "commonjs",
   "main": "dist/index.js",
   "bin": {
@@ -10,7 +10,8 @@
   "preferGlobal": false,
   "scripts": {
     "test": "ncc run src/index.js",
-    "build": "ncc build src/index.js -o ./dist"
+    "build": "ncc build src/index.js -o ./dist",
+    "encrypt-secrets": "node encrypt-secrets.js"
   },
   "repository": {
     "type": "git",

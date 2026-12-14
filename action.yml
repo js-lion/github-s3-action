@@ -5,22 +5,12 @@ description: "github actions s3 upload"
 author: "svon.me@gmail.com"
 
 inputs:
-  region:
-    description: "Bucket location"
-    required: false
-  bucket:
-    description: "Bucket name"
-    required: false
-    default: "22"
-  host:
-    description: "Bucket host"
-    required: true
-  access:
-    description: "Access key"
-    required: true
   secret:
-    description: "Secret key"
+    description: "Secret used to decrypt the S3 configuration"
     required: true
+  decrypt:
+    description: "Optional path to an external encrypted S3 configuration file"
+    required: false
   local:
     description: "Localhost file address"
     required: true

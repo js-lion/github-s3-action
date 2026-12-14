@@ -21,5 +21,9 @@
 
 node_modules
 
+# Local plaintext configuration used only to generate src/secrets.js
+secrets-config.json
+secrets-config.local.json
+
 
 
